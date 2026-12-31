@@ -1,4 +1,4 @@
-# Thiranex Task 4 – Data Cleaning & Reporting Automation
+# Data Cleaning & Reporting Automation
 
 ## Project Overview
 This project focuses on cleaning and analysing a cafe sales dataset containing 10,000 transactions using Python. It automates data cleaning, generates sales summaries and creates visualisations in an Excel report.
